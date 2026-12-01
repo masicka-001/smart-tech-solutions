@@ -107,11 +107,11 @@ body{background:#f5f5f5}
 /* FIXED GRID: 3 per row on phone, 4 per row on computer */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 @media(min-width:900px)/* ALIBABA STYLE: 2 BIG per row on phone, 4 on computer */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:14px}}
 .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column}
 .card .img-box{background:#f8fafc;width:100%;aspect-ratio:1/1;display:block;overflow:hidden}
-.card .img-box img{width:100%;height:100%;object-fit:cover;display:block}
+.card .img-box img{width:100%;height:150%;object-fit:cover;display:block}
 .card .info{padding:8px 8px 10px;text-align:left}
 .card h3{font-size:13px;line-height:1.35;text-align:left;min-height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333}
 .spec{font-size:11px;color:#666;text-align:left;line-height:1.3;min-height:28px;overflow:hidden}
@@ -186,7 +186,7 @@ LIPA_PAGE = """
 <div class="lipa-box">
 <h3>{{ lp.name }}</h3>
 <p>{{ lp.note }}</p>
-<p><b>Deposit:</b> From KSh 2,500</p>
+<p><b>Deposit:</b> From KSh 1,500</p>
 <p><b>Daily:</b> From KSh 70 / day</p>
 <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone={{ wa }}&text={{ lp.msg }}">Check My Deposit - WhatsApp</a>
 </div>
