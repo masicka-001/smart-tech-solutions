@@ -1,11 +1,17 @@
 # SMART TECH SOLUTIONS - 0701788919 - FIXED - LIPA + CART REMOVED FOR LISTED PHONES
-from flask import Flask, render_template_string, request, redirect, url_for, session
+from flask import Flask, render_template_string, request, redirect, url_for, session, send_from_directory
 import urllib.parse, csv, os
 
 app = Flask(__name__)
 app.secret_key = "smart-tech-solutions-phones-123"
 WHATSAPP = "254701788919"
 WA_MSG = "Hello Smart Tech Solution! I came across this phone and I'm really interested. Could you please share more details on the specs, price, and availability? Thank you!"
+
+@app.route('/<filename>')
+def serve_root_image(filename):
+    if filename.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        return send_from_directory(os.path.dirname(__file__), filename)
+    return "Not found", 404
 
 # --- YOUR REMOVAL LIST ---
 def is_blocked_phone(name):
