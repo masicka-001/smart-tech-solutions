@@ -10,22 +10,17 @@ WA_MSG = "Hello Smart Tech Solution! I came across this phone and I'm really int
 # --- YOUR REMOVAL LIST ---
 def is_blocked_phone(name):
     n = name.lower().strip()
-    # 1. Tecno Pova 6 Neo
     if "pova 6 neo" in n or "pova6 neo" in n:
         return True
-    # 2. Realme C75
     if "realme c75" in n:
         return True
-    # 3. ALL Redmi
     if "redmi" in n:
         return True
-    # 4. ALL Tecno EXCEPT Spark 50 - only Spark 50 stays
     if "tecno" in n:
         if "spark 50" in n:
             return False
         else:
             return True
-    # 5. ALL Samsung S Ultra
     if "samsung" in n and "ultra" in n:
         return True
     if "galaxy s" in n and "ultra" in n:
@@ -37,17 +32,13 @@ def get_lipa_providers(name, price):
         return []
     n = name.lower()
     providers = []
-    # MOGO: Tecno Spark 50, Infinix, itel, OPPO, ZTI / ZTE
     if any(x in n for x in ["tecno spark 50", "infinix", "itel", "oppo", "zti", "zte"]) and price <= 70000:
         providers.append({"name": "Mogo", "deposit_pct": 25, "weeks": 26, "note": "Tecno Spark 50 / Infinix / itel / OPPO / ZTI only - ID + 6 months M-PESA"})
-    # WATU: Samsung A-series ONLY - now includes A18
     if "samsung" in n and any(x in n for x in ["a07", "a17", "a18", "a26", "a36", "a56"]):
         providers.append({"name": "Watu Credit - Watu Simu", "deposit_pct": 25, "weeks": 26, "note": "Samsung A-series ONLY - ID + Safaricom 6 months"})
-    # ONFON: Samsung (not Ultra), Tecno Spark 50, Infinix, itel, OPPO, Vivo, Realme (not C75), ZTI
     if any(x in n for x in ["samsung", "tecno spark 50", "infinix", "itel", "oppo", "vivo", "realme", "zti", "zte"]) and price <= 70000:
         if "ultra" not in n and "c75" not in n and "gt" not in n:
             providers.append({"name": "Onfon", "deposit_pct": 30, "weeks": 26, "note": "Deposit from KSh 1,000 - Dial *797# to check - Same day"})
-    # SUNKING: Only SunKing EZ 1 / EZ 2 / EZ 3 / EZ 3 Pro
     if "sunking" in n or "ez 1" in n or "ez 2" in n or "ez 3" in n:
         providers.append({"name": "SunKing EasyBuy", "deposit_pct": 15, "weeks": 52, "note": "SunKing EZ ONLY - KSh 2,299-3,099 deposit - KSh 55-65/day"})
     seen = set()
@@ -73,7 +64,9 @@ def load_products():
                 name = row["name"]
                 price = int(row["price"])
                 blocked = is_blocked_phone(name)
-                products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/static/images/{row['image'].strip()}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
+                # FIX: encode spaces / special chars in image filename
+                img_file = urllib.parse.quote(row["image"].strip())
+                products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/static/images/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
             except:
                 pass
     return products
@@ -86,18 +79,22 @@ BASE = """
 body{background:#f5f5f5}
 .header{background:#0f172a;color:#fff;padding:12px 12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
 .header a{color:#fff;text-decoration:none;font-weight:900;font-size:14px}
-.wrap{max-width:1100px;margin:auto;padding:10px 8px 90px}
-.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.card{background:#fff;border-radius:12px;padding:8px;text-align:center;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.08)}
-.card .img-box{background:#fff;width:100%;height:90px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px}
-.card .img-box img{width:100%;height:100%;object-fit:contain;padding:6px}
-@media(min-width:700px){.card .img-box{height:110px}}
-.card h3{font-size:11px;line-height:1.3;text-align:left;height:32px;overflow:hidden;margin:7px 2px 3px}
-.spec{font-size:10px;color:#666;text-align:left;line-height:1.3;height:28px;overflow:hidden}
-.price{color:#0f172a;font-weight:900;text-align:left;font-size:12px;margin-top:4px}
-.price s{color:#999;font-weight:400;font-size:10px}
-.stock{font-size:10px;color:green;text-align:left;margin:2px 0}
-.btn{display:block;background:#0f172a;color:#fff;padding:7px;border-radius:7px;text-decoration:none;font-weight:800;font-size:11px;margin-top:6px;border:none;width:100%;cursor:pointer;text-align:center}
+.wrap{max-width:1200px;margin:auto;padding:10px 8px 90px}
+/* FIXED GRID: 3 per row on phone, 4 per row on computer */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(min-width:900px)/* ALIBABA STYLE: 2 BIG per row on phone, 4 on computer */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:14px}}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column}
+.card .img-box{background:#f8fafc;width:100%;aspect-ratio:1/1;display:block;overflow:hidden}
+.card .img-box img{width:100%;height:100%;object-fit:cover;display:block}
+.card .info{padding:8px 8px 10px;text-align:left}
+.card h3{font-size:13px;line-height:1.35;text-align:left;min-height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333}
+.spec{font-size:11px;color:#666;text-align:left;line-height:1.3;min-height:28px;overflow:hidden}
+.price{color:#0f172a;font-weight:900;text-align:left;font-size:14px;margin-top:5px}
+.price s{color:#999;font-weight:400;font-size:11px;display:block}
+.stock{font-size:11px;color:green;text-align:left;margin:4px 0}
+.btn{display:block;background:#0f172a;color:#fff;padding:8px;border-radius:7px;text-decoration:none;font-weight:800;font-size:12px;margin-top:6px;border:none;width:100%;cursor:pointer;text-align:center}
 .btn-wa{background:#25d366}
 .btn-lipa{background:#f59e0b;color:#000}
 input{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8px}
@@ -122,7 +119,8 @@ HOME = """
 <h2 style="margin:8px 2px;font-size:15px">📱 {{ total }} Phones Available</h2>
 <form method="get" action="/"><input name="q" value="{{ q }}" placeholder="Search Samsung, iPhone, Tecno..."><button class="btn" type="submit">SEARCH</button></form>
 <div class="grid">{% for p in products %}<div class="card">
-<div class="img-box"><img src="{{ p.img }}" loading="lazy"></div>
+<div class="img-box"><img src="{{ p.img }}" loading="lazy" alt="{{ p.name }}" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x600?text=SMART+TECH'"></div>
+<div class="info">
 <h3>{{ p.name }}</h3><p class="spec">{{ p.spec }}</p>
 <div class="price">KSh {{ "{:,}".format(p.price) }} <s>KSh {{ "{:,}".format(p.old) }}</s></div>
 {% if p.lipa %}<p class="stock">✅ In Stock • Lipa Pole Pole Available</p>{% else %}<p class="stock" style="color:#999">💰 Cash / WhatsApp Only</p>{% endif %}
@@ -132,16 +130,15 @@ HOME = """
 </div>{% endfor %}</div>
 """
 
-LIPA_PAGE =LIPA_PAGE = """
+LIPA_PAGE = """
 <a href="/">Back to Phones</a>
 <div style="background:#fff;padding:14px;border-radius:12px;margin:10px 0;text-align:center">
-<img src="{{ p.img }}" style="width:120px;height:120px;object-fit:contain">
+<img src="{{ p.img }}" style="width:180px;height:180px;object-fit:contain" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=SMART+TECH'">
 <h2 style="font-size:16px;margin-top:8px">{{ p.name }}</h2>
 <p style="font-size:12px;color:#666">{{ p.spec }}</p>
 <h3 style="margin-top:8px">Cash Price: KSh {{ "{:,}".format(p.price) }}</h3>
 <p style="font-size:12px;color:green">This phone QUALIFIES for Lipa Pole Pole!</p>
 </div>
-
 <div style="background:#fef3c7;padding:14px;border-radius:12px;text-align:center;margin:10px 0;border:2px solid #f59e0b">
 <h3 style="font-size:16px">LIPA POLE POLE</h3>
 <p style="font-size:14px;margin-top:6px"><b>Deposit: From KSh 2,500</b></p>
@@ -170,7 +167,6 @@ LIPA_PAGE =LIPA_PAGE = """
 <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone={{ wa }}&text={{ lp.msg }}">Check My Deposit - WhatsApp</a>
 </div>
 {% endfor %}
-
 <div style="background:#e0f2fe;padding:12px;border-radius:10px;text-align:center"><b>How it works:</b><br><span style="font-size:12px">1. Click WhatsApp  2. Send ID  3. We check your limit  4. Pay deposit  5. Take phone same day!</span></div>
 """
 CART_PAGE = """
@@ -180,7 +176,6 @@ CART_PAGE = """
 {% if items[0].product.lipa %}<a class="btn btn-lipa" href="/lipa/{{ items[0].product.id }}">📱 Pay with LIPA POLE POLE Instead</a>{% endif %}
 {% else %}<p>Cart is empty. <a href="/">Go buy a phone</a></p>{% endif %}
 """
-
 CHECKOUT = """
 <h2>⚡ Quick Order - Delivery country wide</h2>
 <form method="post" action="/checkout"><input name="name" placeholder="Your Full Name" required><input name="phone" placeholder="Phone e.g. 0701 788 919" required><input name="location" placeholder="Location / Estate" required>
@@ -208,7 +203,6 @@ def lipa(pid):
         return redirect(url_for("home"))
     providers = []
     for lp in prod["providers"]:
-        # No exact amount - only From price, to avoid customer argument
         msg = urllib.parse.quote(f"Hello SMART TECH, I want {prod['name']} with LIPA POLE POLE via {lp['name']}.  here is my number check if i have qualified. My name is:")
         providers.append({**lp, "msg": msg})
     content = render_template_string(LIPA_PAGE, p=prod, providers=providers, wa=WHATSAPP)
