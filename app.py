@@ -55,6 +55,12 @@ def is_lipa_eligible(name, price):
 def load_products():
     products = []
     path = os.path.join(os.path.dirname(__file__), "products.csv")
+    img_dir = os.path.join(os.path.dirname(__file__), "static", "images")
+    # Build list of real files, lowercased for matching
+    real_files = {}
+    if os.path.exists(img_dir):
+        for fn in os.listdir(img_dir):
+            real_files[fn.lower()] = fn
     if not os.path.exists(path):
         return products
     with open(path, encoding="utf-8") as f:
@@ -64,8 +70,20 @@ def load_products():
                 name = row["name"]
                 price = int(row["price"])
                 blocked = is_blocked_phone(name)
-                # FIX: encode spaces / special chars in image filename
-                img_file = urllib.parse.quote(row["image"].strip())
+                wanted = row["image"].strip()
+                # Try exact, then lower-case match, then try .jpg/.jpeg/.png/.webp
+                found = None
+                if wanted in os.listdir(img_dir) if os.path.exists(img_dir) else False:
+                    found = wanted
+                elif wanted.lower() in real_files:
+                    found = real_files[wanted.lower()]
+                else:
+                    base = wanted.rsplit(".",1)[0].lower() if "." in wanted else wanted.lower()
+                    for ext in [".jpg",".jpeg",".png",".webp"]:
+                        if base+ext in real_files:
+                            found = real_files[base+ext]
+                            break
+                img_file = urllib.parse.quote(found) if found else urllib.parse.quote(wanted)
                 products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/static/images/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
             except:
                 pass
