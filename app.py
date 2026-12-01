@@ -84,7 +84,7 @@ def load_products():
                             found = real_files[base+ext]
                             break
                 img_file = urllib.parse.quote(found) if found else urllib.parse.quote(wanted)
-                products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/static/images/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
+                products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
             except:
                 pass
     return products
