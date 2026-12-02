@@ -1,4 +1,4 @@
-# SMART TECH SOLUTIONS - 0701788919 - FIXED - LIPA + CART REMOVED FOR LISTED PHONES
+# SMART TECH SOLUTIONS - 0701788919 - ALIBABA STYLE - 2 PER ROW
 from flask import Flask, render_template_string, request, redirect, url_for, session, send_from_directory
 import urllib.parse, csv, os
 
@@ -10,7 +10,6 @@ WA_MSG = "Hello Smart Tech Solution! I came across this phone and I'm really int
 @app.route('/<filename>')
 def serve_root_image(filename):
     if filename.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
-        # Check static/images first (OLD WAY), then root
         static_path = os.path.join(os.path.dirname(__file__), "static", "images", filename)
         if os.path.exists(static_path):
             return send_from_directory(os.path.join(os.path.dirname(__file__), "static", "images"), filename)
@@ -65,10 +64,8 @@ def is_lipa_eligible(name, price):
 def load_products():
     products = []
     path = os.path.join(os.path.dirname(__file__), "products.csv")
-    # OLD WAY: images in static/images - RETURNED
     img_dir = os.path.join(os.path.dirname(__file__), "static", "images")
     root_dir = os.path.dirname(__file__)
-    # Build list of real files, lowercased for matching - check BOTH folders
     real_files = {}
     for d in [img_dir, root_dir]:
         if os.path.exists(d):
@@ -84,7 +81,6 @@ def load_products():
                 price = int(row["price"])
                 blocked = is_blocked_phone(name)
                 wanted = row["image"].strip()
-                # OLD NAMING: just filename like samsung-a07.jpg
                 found = None
                 if os.path.exists(img_dir) and wanted in os.listdir(img_dir):
                     found = wanted
@@ -107,22 +103,23 @@ BASE = """
 <title>SMART TECH SOLUTIONS - Best Phones in Kenya - and we also offer lipa mdogo mdogo phones</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#f5f5f5}
+body{background:#fff}
 .header{background:#0f172a;color:#fff;padding:12px 12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
 .header a{color:#fff;text-decoration:none;font-weight:900;font-size:14px}
-.wrap{max-width:1200px;margin:auto;padding:10px 8px 90px}
-/* FIXED: 2 per row on phone, 4 per row on computer */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:14px}}
-.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.08);display:flex;flex-direction:column}
-.card .img-box{background:#fff;width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:6px}
-.card .img-box img{width:100%;height:100%;object-fit:contain;display:block}
-.card .info{padding:8px 8px 10px;text-align:left}
-.card h3{font-size:13px;line-height:1.35;text-align:left;min-height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333}
-.spec{font-size:11px;color:#666;text-align:left;line-height:1.3;min-height:28px;overflow:hidden}
-.price{color:#0f172a;font-weight:900;text-align:left;font-size:14px;margin-top:5px}
+.wrap{max-width:1200px;margin:auto;padding:10px 6px 90px}
+/* ALIBABA STYLE: ALWAYS 2 PER ROW - PHONE + COMPUTER */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:12px}}
+.card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:#333}
+.card .img-box{background:#f8f8f8;width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .img-box img{width:100%;height:100%;object-fit:cover;display:block}
+.card .info{padding:6px 2px 8px;text-align:left}
+.card h3{font-size:13px;line-height:1.35;text-align:left;height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.spec{font-size:11px;color:#999;text-align:left;line-height:1.3;height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.price{color:#000;font-weight:900;text-align:left;font-size:15px;margin-top:4px}
 .price s{color:#999;font-weight:400;font-size:11px;display:block}
-.stock{font-size:11px;color:green;text-align:left;margin:4px 0}
+.stock{font-size:11px;color:green;text-align:left;margin:3px 0}
+.lipa-tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:10px;font-weight:700;padding:2px 6px;border-radius:10px;margin-top:3px}
 .btn{display:block;background:#0f172a;color:#fff;padding:8px;border-radius:7px;text-decoration:none;font-weight:800;font-size:12px;margin-top:6px;border:none;width:100%;cursor:pointer;text-align:center}
 .btn-wa{background:#25d366}
 .btn-lipa{background:#f59e0b;color:#000}
@@ -147,16 +144,15 @@ HOME = """
 <div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE - ON SELECTED PHONES</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Yellow button only.</span></div>
 <h2 style="margin:8px 2px;font-size:15px">📱 {{ total }} Phones Available</h2>
 <form method="get" action="/"><input name="q" value="{{ q }}" placeholder="Search Samsung, iPhone, Tecno..."><button class="btn" type="submit">SEARCH</button></form>
-<div class="grid">{% for p in products %}<div class="card">
+<div class="grid">{% for p in products %}
+<a class="card" href="https://api.whatsapp.com/send?phone={{ wa }}&text={{ wa_msg }}">
 <div class="img-box"><img src="{{ p.img }}" loading="lazy" alt="{{ p.name }}" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x600?text=SMART+TECH'"></div>
 <div class="info">
-<h3>{{ p.name }}</h3><p class="spec">{{ p.spec }}</p>
+<h3>{{ p.name }}</h3>
+<p class="spec">{{ p.spec }}</p>
 <div class="price">KSh {{ "{:,}".format(p.price) }} <s>KSh {{ "{:,}".format(p.old) }}</s></div>
-{% if p.lipa %}<p class="stock">✅ In Stock • Lipa Pole Pole Available</p>{% else %}<p class="stock" style="color:#999">💰 Cash / WhatsApp Only</p>{% endif %}
-{% if p.show_cart %}<a class="btn" href="/add/{{ p.id }}">ADD TO CART</a>{% endif %}
-<a class="btn btn-wa" href="https://api.whatsapp.com/send?phone={{ wa }}&text={{ wa_msg }}">💬 WhatsApp Order</a>
-{% if p.lipa %}<a class="btn btn-lipa" href="/lipa/{{ p.id }}">📱 LIPA POLE POLE</a>{% endif %}
-</div>{% endfor %}</div>
+{% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💰 Cash / WhatsApp Only</p>{% endif %}
+</div></a>{% endfor %}</div>
 """
 
 LIPA_PAGE = """
