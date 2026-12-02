@@ -1,11 +1,11 @@
-# SMART TECH SOLUTIONS - 0701788919 - ALIBABA STYLE - 2 PER ROW
+# SMART TECH SOLUTIONS - 0701788919 - ALIBABA STYLE + ORDER + SAMSUNG A08 ADDED
 from flask import Flask, render_template_string, request, redirect, url_for, session, send_from_directory
 import urllib.parse, csv, os
 
 app = Flask(__name__)
 app.secret_key = "smart-tech-solutions-phones-123"
 WHATSAPP = "254701788919"
-WA_MSG = "Hello Smart Tech Solution! I came across this phone and I'm really interested. Could you please share more details on the specs, price, and availability? Thank you!"
+WA_MSG = "Hi Smart Tech Solutions! Hope you are doing well! I saw a phone on your website and I would love to order it. Please help me with details. Thank you so much!"
 
 @app.route('/<filename>')
 def serve_root_image(filename):
@@ -43,7 +43,7 @@ def get_lipa_providers(name, price):
     providers = []
     if any(x in n for x in ["tecno spark 50", "infinix", "itel", "oppo", "zti", "zte"]) and price <= 70000:
         providers.append({"name": "Mogo", "deposit_pct": 25, "weeks": 26, "note": "Tecno Spark 50 / Infinix / itel / OPPO / ZTI only - ID + 6 months M-PESA"})
-    if "samsung" in n and any(x in n for x in ["a07", "a17", "a18", "a26", "a36", "a56"]):
+    if "samsung" in n and any(x in n for x in ["a07", "a08", "a17", "a18", "a26", "a36", "a56"]):
         providers.append({"name": "Watu Credit - Watu Simu", "deposit_pct": 25, "weeks": 26, "note": "Samsung A-series ONLY - ID + Safaricom 6 months"})
     if any(x in n for x in ["samsung", "tecno spark 50", "infinix", "itel", "oppo", "vivo", "realme", "zti", "zte"]) and price <= 70000:
         if "ultra" not in n and "c75" not in n and "gt" not in n:
@@ -71,31 +71,49 @@ def load_products():
         if os.path.exists(d):
             for fn in os.listdir(d):
                 real_files[fn.lower()] = fn
-    if not os.path.exists(path):
-        return products
-    with open(path, encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for i, row in enumerate(reader, start=1):
-            try:
-                name = row["name"]
-                price = int(row["price"])
-                blocked = is_blocked_phone(name)
-                wanted = row["image"].strip()
-                found = None
-                if os.path.exists(img_dir) and wanted in os.listdir(img_dir):
-                    found = wanted
-                elif wanted.lower() in real_files:
-                    found = real_files[wanted.lower()]
-                else:
-                    base = wanted.rsplit(".",1)[0].lower() if "." in wanted else wanted.lower()
-                    for ext in [".jpg",".jpeg",".png",".webp"]:
-                        if base+ext in real_files:
-                            found = real_files[base+ext]
-                            break
-                img_file = urllib.parse.quote(found) if found else urllib.parse.quote(wanted)
-                products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": not blocked})
-            except:
-                pass
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            for i, row in enumerate(reader, start=1):
+                try:
+                    name = row["name"]
+                    price = int(row["price"])
+                    blocked = is_blocked_phone(name)
+                    wanted = row["image"].strip()
+                    found = None
+                    if os.path.exists(img_dir) and wanted in os.listdir(img_dir):
+                        found = wanted
+                    elif wanted.lower() in real_files:
+                        found = real_files[wanted.lower()]
+                    else:
+                        base = wanted.rsplit(".",1)[0].lower() if "." in wanted else wanted.lower()
+                        for ext in [".jpg",".jpeg",".png",".webp"]:
+                            if base+ext in real_files:
+                                found = real_files[base+ext]
+                                break
+                    img_file = urllib.parse.quote(found) if found else urllib.parse.quote(wanted)
+                    # FRIENDLY + WELCOMING MESSAGE WITH THIS EXACT PHONE NAME
+                    order_msg = f"Hi Smart Tech Solutions! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {name} - KSh {price:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
+                    wa_link = f"https://api.whatsapp.com/send?phone={WHATSAPP}&text={urllib.parse.quote(order_msg)}"
+                    products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": True, "wa_link": wa_link})
+                except:
+                    pass
+    # --- NEW: SAMSUNG A08 ADDED AUTOMATICALLY - NO NEED TO EDIT CSV ---
+    existing_names = [p["name"].lower() for p in products]
+    next_id = len(products) + 1
+    new_phones = [
+        {"name": "Samsung Galaxy A08 - 4GB RAM - 64GB", "price": 17499, "old": 19999, "spec": "4GB RAM - 64GB Storage - Dual SIM", "image": "samsung-a08.jpg"},
+        {"name": "Samsung Galaxy A08 - 4GB RAM - 128GB", "price": 20499, "old": 22999, "spec": "4GB RAM - 128GB Storage - Dual SIM", "image": "samsung-a08.jpg"},
+    ]
+    for np in new_phones:
+        if np["name"].lower() not in existing_names:
+            wanted = np["image"]
+            found = wanted.lower() in real_files and real_files[wanted.lower()] or wanted
+            img_file = urllib.parse.quote(found)
+            order_msg = f"Hi Smart Tech Solutions! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {np['name']} - KSh {np['price']:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
+            wa_link = f"https://api.whatsapp.com/send?phone={WHATSAPP}&text={urllib.parse.quote(order_msg)}"
+            products.append({"id": next_id, "name": np["name"], "price": np["price"], "old": np["old"], "spec": np["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(np["name"], np["price"]), "providers": get_lipa_providers(np["name"], np["price"]), "blocked": False, "show_cart": True, "wa_link": wa_link})
+            next_id += 1
     return products
 
 BASE = """
@@ -107,13 +125,13 @@ body{background:#fff}
 .header{background:#0f172a;color:#fff;padding:12px 12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
 .header a{color:#fff;text-decoration:none;font-weight:900;font-size:14px}
 .wrap{max-width:1200px;margin:auto;padding:10px 6px 90px}
-/* ALIBABA STYLE: ALWAYS 2 PER ROW - PHONE + COMPUTER */
+/* ALIBABA STYLE: ALWAYS 2 PER ROW */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:12px}}
-.card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:#333}
-.card .img-box{background:#f8f8f8;width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.card .img-box img{width:100%;height:100%;object-fit:cover;display:block}
-.card .info{padding:6px 2px 8px;text-align:left}
+.card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;color:#333;border:1px solid #f0f0f0}
+.card .img-box{background:#fff;width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:8px}
+.card .img-box img{width:100%;height:100%;object-fit:contain;display:block}
+.card .info{padding:6px 4px 8px;text-align:left}
 .card h3{font-size:13px;line-height:1.35;text-align:left;height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .spec{font-size:11px;color:#999;text-align:left;line-height:1.3;height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .price{color:#000;font-weight:900;text-align:left;font-size:15px;margin-top:4px}
@@ -123,6 +141,8 @@ body{background:#fff}
 .btn{display:block;background:#0f172a;color:#fff;padding:8px;border-radius:7px;text-decoration:none;font-weight:800;font-size:12px;margin-top:6px;border:none;width:100%;cursor:pointer;text-align:center}
 .btn-wa{background:#25d366}
 .btn-lipa{background:#f59e0b;color:#000}
+.btn-cart{background:#0f172a}
+.btn-order{background:#25d366;font-size:12px;padding:8px}
 input{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8px}
 .topbar{background:#38bdf8;text-align:center;padding:8px 6px;font-size:12px;font-weight:700}
 .banner{background:#0f172a;color:#fff;padding:14px 10px;border-radius:10px;margin:8px 0;text-align:center}
@@ -141,18 +161,20 @@ input{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8
 
 HOME = """
 <div class="banner"><h2>🔥 Best Phone Deals in Kenya</h2><p>Original Phones • 1 Year Warranty • Delivery country wide • Lipa Pole Pole on Selected Phones • we are located at Nairobi CBD and Kricho Town Call 0701 788 919</p></div>
-<div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE - ON SELECTED PHONES</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Yellow button only.</span></div>
+<div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE - ON SELECTED PHONES</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Ask on WhatsApp.</span></div>
 <h2 style="margin:8px 2px;font-size:15px">📱 {{ total }} Phones Available</h2>
 <form method="get" action="/"><input name="q" value="{{ q }}" placeholder="Search Samsung, iPhone, Tecno..."><button class="btn" type="submit">SEARCH</button></form>
 <div class="grid">{% for p in products %}
-<a class="card" href="https://api.whatsapp.com/send?phone={{ wa }}&text={{ wa_msg }}">
+<div class="card">
 <div class="img-box"><img src="{{ p.img }}" loading="lazy" alt="{{ p.name }}" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x600?text=SMART+TECH'"></div>
 <div class="info">
 <h3>{{ p.name }}</h3>
 <p class="spec">{{ p.spec }}</p>
 <div class="price">KSh {{ "{:,}".format(p.price) }} <s>KSh {{ "{:,}".format(p.old) }}</s></div>
 {% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💰 Cash / WhatsApp Only</p>{% endif %}
-</div></a>{% endfor %}</div>
+<a class="btn btn-order" href="{{ p.wa_link }}">ORDER</a>
+<a class="btn btn-cart" href="/add/{{ p.id }}">🛒 ADD TO CART</a>
+</div></div>{% endfor %}</div>
 """
 
 LIPA_PAGE = """
@@ -198,7 +220,6 @@ CART_PAGE = """
 <h2>🛒 Your Cart</h2>{% if items %}{% for it in items %}
 <div style="background:#fff;padding:12px;border-radius:8px;margin:8px 0;display:flex;justify-content:space-between"><div><b>{{ it.product.name }}</b><br>KSh {{ "{:,}".format(it.product.price) }} x {{ it.qty }}</div><div><a href="/remove/{{ it.product.id }}">❌ Remove</a></div></div>{% endfor %}
 <h3>Total: KSh {{ "{:,}".format(total) }}</h3><a class="btn" href="/checkout">PLACE ORDER →</a>
-{% if items[0].product.lipa %}<a class="btn btn-lipa" href="/lipa/{{ items[0].product.id }}">📱 Pay with LIPA POLE POLE Instead</a>{% endif %}
 {% else %}<p>Cart is empty. <a href="/">Go buy a phone</a></p>{% endif %}
 """
 CHECKOUT = """
@@ -228,7 +249,7 @@ def lipa(pid):
         return redirect(url_for("home"))
     providers = []
     for lp in prod["providers"]:
-        msg = urllib.parse.quote(f"Hello SMART TECH, I want {prod['name']} with LIPA POLE POLE via {lp['name']}.  here is my number check if i have qualified. My name is:")
+        msg = urllib.parse.quote(f"Hi SMART TECH! Hope you are doing well! I want {prod['name']} with LIPA POLE POLE via {lp['name']}. Please check if I qualify. My name is:")
         providers.append({**lp, "msg": msg})
     content = render_template_string(LIPA_PAGE, p=prod, providers=providers, wa=WHATSAPP)
     return render_template_string(BASE, content=content, cart_count=sum(get_cart().values()))
@@ -237,8 +258,8 @@ def lipa(pid):
 def add(pid):
     PRODUCTS = load_products()
     prod = next((p for p in PRODUCTS if p["id"] == pid), None)
-    if prod and prod["blocked"]:
-        return redirect(f"https://api.whatsapp.com/send?phone={WHATSAPP}&text={urllib.parse.quote('Hello SMART TECH, I want ' + prod['name'] + ' - KSh ' + str(prod['price']) + '. Cash / WhatsApp order.')}")
+    if not prod:
+        return redirect(url_for("home"))
     cart = get_cart()
     cart[str(pid)] = cart.get(str(pid), 0) + 1
     session["cart"] = cart
@@ -259,7 +280,7 @@ def cart():
     total = 0
     for pid, qty in cart.items():
         prod = next((p for p in PRODUCTS if p["id"] == int(pid)), None)
-        if prod and not prod["blocked"]:
+        if prod:
             items.append({"product": prod, "qty": qty})
             total += prod["price"] * qty
     content = render_template_string(CART_PAGE, items=items, total=total)
