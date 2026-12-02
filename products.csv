@@ -84,47 +84,46 @@ Itel S24 - 8GB RAM - 256GB,18799,22799,8GB RAM - 256GB Storage - Dual SIM,itel-s
 Itel S25 Ultra - 8GB RAM - 256GB,23799,27799,8GB RAM - 256GB Storage - Dual SIM,itel-s25-ultra.jpg
 Infinix GT 50 - 12GB RAM - 256GB,48799,52799,12GB RAM - 256GB Storage - Dual SIM - 5G - Gaming - 144Hz,infinix-gt-50-5g.jpg
 Infinix Zero Flip - 8GB RAM - 512GB,46799,50799,8GB RAM - 512GB Storage - Dual SIM - 5G - Flip Phone,infinix-zero-flip-5g.jpg
-id,name,brand,category,storage,ram,price_kes,old_price_kes,stock_status,condition,description
-1,Google Pixel 11,Google,Pixel,256GB,12GB,105000,119000,in_stock,New,Original Google Pixel 11. Tensor G6, 6.3 inch OLED, Triple Camera, Pure Android, 7 Years Updates. 1 Year Warranty. Lipa Pole Pole Available. Delivery Countrywide.
-2,Google Pixel 11 Pro,Google,Pixel,256GB,16GB,140000,159000,in_stock,New,Original Google Pixel 11 Pro. Tensor G6, 6.3 inch Super Actua, Pro Camera, 16GB RAM. 1 Year Warranty. Lipa Pole Pole Available.
-3,Google Pixel 11 Pro XL,Google,Pixel,256GB,16GB,155000,179000,in_stock,New,Original Google Pixel 11 Pro XL. Tensor G6, 6.8 inch Super Actua, Biggest Battery, Pro Camera. 1 Year Warranty.
-4,Google Pixel 10,Google,Pixel,128GB,12GB,78000,99000,in_stock,New,Original Google Pixel 10. Tensor G5, 6.3 inch 120Hz, 5x Telephoto, Pure Android. 1 Year Warranty. Lipa Pole Pole Available.
-5,Google Pixel 10,Google,Pixel,256GB,12GB,89000,109000,in_stock,New,Original Google Pixel 10. Tensor G5, 6.3 inch 120Hz, 5x Telephoto, 256GB Storage. 1 Year Warranty.
-6,Google Pixel 10 Pro,Google,Pixel,128GB,16GB,105000,129000,in_stock,New,Original Google Pixel 10 Pro. Tensor G5, 6.3 inch Super Actua, Pro Camera. 1 Year Warranty.
-7,Google Pixel 10 Pro,Google,Pixel,256GB,16GB,118000,139000,in_stock,New,Original Google Pixel 10 Pro. Tensor G5, 6.3 inch Super Actua, 256GB Storage. 1 Year Warranty.
-8,Google Pixel 10 Pro XL,Google,Pixel,256GB,16GB,125000,149000,in_stock,New,Original Google Pixel 10 Pro XL. Tensor G5, 6.8 inch Super Actua, Pro Camera. 1 Year Warranty.
-9,Google Pixel 10 Pro Fold,Google,Pixel,256GB,16GB,205000,239000,in_stock,New,Original Google Pixel 10 Pro Fold. Tensor G5, 8.0 inch Foldable Display. 1 Year Warranty.
-10,Google Pixel 10a,Google,Pixel,128GB,8GB,52000,65000,in_stock,New,Original Google Pixel 10a. Tensor G4, 6.3 inch 120Hz, Best Budget Pixel. 1 Year Warranty. Lipa Pole Pole Available.
-11,Google Pixel 10a,Google,Pixel,256GB,8GB,62000,72000,in_stock,New,Original Google Pixel 10a. Tensor G4, 6.3 inch 120Hz, 256GB Storage. 1 Year Warranty.
-12,Google Pixel 9a,Google,Pixel,128GB,8GB,45000,58000,in_stock,New,Original Google Pixel 9a. Tensor G4, 6.3 inch 120Hz, 7 Years Updates. 1 Year Warranty.
-13,Google Pixel 9a,Google,Pixel,256GB,8GB,54000,64000,in_stock,New,Original Google Pixel 9a. Tensor G4, 6.3 inch 120Hz, 256GB Storage. 1 Year Warranty.
-14,Google Pixel 8a,Google,Pixel,128GB,8GB,35000,45000,in_stock,New,Original Google Pixel 8a. Tensor G3, 6.1 inch 120Hz. 1 Year Warranty.
-15,Google Pixel 9,Google,Pixel,128GB,12GB,62000,75000,in_stock,Ex-UK,Ex-UK Google Pixel 9. Tested, Clean, Tensor G4. 3 Months Warranty.
-16,Google Pixel 9 Pro,Google,Pixel,128GB,16GB,85000,100000,in_stock,Ex-UK,Ex-UK Google Pixel 9 Pro. Tested, Clean, Tensor G4. 3 Months Warranty.
-17,Google Pixel 8 Pro,Google,Pixel,128GB,12GB,48000,60000,in_stock,Ex-UK,Ex-UK Google Pixel 8 Pro. Tested, Clean, Tensor G3. 3 Months Warranty.
-18,Google Pixel 7 Pro,Google,Pixel,128GB,12GB,32000,42000,in_stock,Ex-UK,Ex-UK Google Pixel 7 Pro. Tested, Clean, Tensor G2. 3 Months Warranty.
-19,Oppo A3x,Oppo,A Series,64GB,4GB,13999,19999,in_stock,New,Original Oppo A3x. 6.67 inch Display, 5100mAh Battery, 45W Flash Charge, 50MP Camera. 1 Year Warranty. Lipa Pole Pole Available. Delivery Countrywide.
-20,Oppo A3x,Oppo,A Series,128GB,4GB,16499,21500,in_stock,New,Original Oppo A3x. 6.67 inch Display, 5100mAh Battery, 45W Flash Charge, 50MP Camera. 1 Year Warranty. Lipa Pole Pole Available.
-21,Oppo A5 4G,Oppo,A Series,128GB,6GB,23500,25999,in_stock,New,Original Oppo A5 4G. 6.67 inch Display, 6000mAh Battery, 45W SUPERVOOC, IP65. 1 Year Warranty. Lipa Pole Pole Available.
-22,Oppo A5 4G,Oppo,A Series,256GB,8GB,25500,28999,in_stock,New,Original Oppo A5 4G. 6.67 inch Display, 6000mAh Battery, 45W SUPERVOOC, 8GB RAM. 1 Year Warranty.
-23,Oppo A5 Pro,Oppo,A Series,256GB,8GB,32500,36999,in_stock,New,Original Oppo A5 Pro. 6.67 inch Display, 6000mAh Battery, 50MP Camera, Military Grade Durability. 1 Year Warranty.
-24,Oppo A6x 4G,Oppo,A Series,64GB,4GB,20000,21999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, Snapdragon 685, 50MP Camera. 2 Years Warranty.
-25,Oppo A6x 4G,Oppo,A Series,128GB,4GB,23000,24999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, Snapdragon 685. 2 Years Warranty.
-26,Oppo A6x 4G,Oppo,A Series,256GB,4GB,24500,26999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, 256GB Storage. 2 Years Warranty.
-27,Oppo A6 4G,Oppo,A Series,256GB,8GB,36000,39999,in_stock,New,Original Oppo A6 4G. 6.75 inch 120Hz Display, 6500mAh Battery, 50MP Camera. 2 Years Warranty.
-28,Oppo A6 Pro 4G,Oppo,A Series,256GB,8GB,44000,47999,in_stock,New,Original Oppo A6 Pro 4G. 6.57 inch Display, 7000mAh Battery, IP69, 80W Flash Charge. 2 Years Warranty.
-29,Oppo A6 Pro 5G,Oppo,A Series,256GB,8GB,45500,49999,in_stock,New,Original Oppo A6 Pro 5G. 6.57 inch Display, 7000mAh Battery, IP69, 80W Flash Charge, 5G. 2 Years Warranty.
-30,Oppo Reno 11F,Oppo,Reno,256GB,8GB,42500,46999,in_stock,New,Original Oppo Reno 11F. 6.7 inch 120Hz AMOLED, 5000mAh Battery, 64MP Camera. 1 Year Warranty.
-31,Oppo Reno 12F 5G,Oppo,Reno,256GB,12GB,44500,49999,in_stock,New,Original Oppo Reno 12F 5G. 6.67 inch AMOLED, 5000mAh Battery, AI Camera, 5G. 1 Year Warranty.
-32,Oppo Reno 14F,Oppo,Reno,512GB,12GB,54000,59999,in_stock,New,Original Oppo Reno 14F. 6.57 inch Display, 6000mAh Battery, 50MP Camera. 2 Years Warranty.
-33,Oppo Reno 15F,Oppo,Reno,512GB,12GB,55000,60000,in_stock,New,Original Oppo Reno 15F. 6.57 inch Display, 7000mAh Battery, Snapdragon 6 Gen 1, 80W SUPERVOOC. 2 Years Warranty.
-34,Oppo Reno 15,Oppo,Reno,512GB,12GB,67500,74999,in_stock,New,Original Oppo Reno 15. 6.59 inch Display, 6500mAh Battery, Snapdragon 7 Gen 4. 2 Years Warranty.
-35,Oppo Reno 15 Pro 5G,Oppo,Reno,512GB,12GB,76500,95000,in_stock,New,Original Oppo Reno 15 Pro 5G. 6.59 inch Display, 6200mAh Battery, Dimensity 8450, 80W SUPERVOOC. 2 Years Warranty.
-36,Oppo Reno 16F,Oppo,Reno,256GB,8GB,63000,69999,in_stock,New,Original Oppo Reno 16F. 6.57 inch Display, 6000mAh Battery, AI Camera. 2 Years Warranty.
-37,Oppo Reno 16,Oppo,Reno,256GB,8GB,72500,79999,in_stock,New,Original Oppo Reno 16. 6.59 inch Display, 6500mAh Battery, Pro Camera. 2 Years Warranty.
-38,Oppo Find X9 Ultra,Oppo,Find X,512GB,12GB,195000,219000,in_stock,New,Original Oppo Find X9 Ultra. Flagship Camera, Hasselblad, 6.82 inch Display, 6000mAh Battery. 1 Year Warranty.
-39,Oppo Find X10 Pro Max,Oppo,Find X,512GB,12GB,197000,229000,in_stock,New,Original Oppo Find X10 Pro Max. Flagship, 200MP Camera, 6.9 inch Display. 1 Year Warranty.
-40,Oppo Find N6,Oppo,Find N,512GB,16GB,225000,259000,in_stock,New,Original Oppo Find N6. Foldable, 8.12 inch Fold Display, 16GB RAM. 1 Year Warranty.
+Google Pixel 11,Google,Pixel,256GB,12GB,105000,119000,in_stock,New,Original Google Pixel 11. Tensor G6, 6.3 inch OLED, Triple Camera, Pure Android, 7 Years Updates. 1 Year Warranty. Lipa Pole Pole Available. Delivery Countrywide.
+Google Pixel 11 Pro,Google,Pixel,256GB,16GB,140000,159000,in_stock,New,Original Google Pixel 11 Pro. Tensor G6, 6.3 inch Super Actua, Pro Camera, 16GB RAM. 1 Year Warranty. Lipa Pole Pole Available.
+Google Pixel 11 Pro XL,Google,Pixel,256GB,16GB,155000,179000,in_stock,New,Original Google Pixel 11 Pro XL. Tensor G6, 6.8 inch Super Actua, Biggest Battery, Pro Camera. 1 Year Warranty.
+Google Pixel 10,Google,Pixel,128GB,12GB,78000,99000,in_stock,New,Original Google Pixel 10. Tensor G5, 6.3 inch 120Hz, 5x Telephoto, Pure Android. 1 Year Warranty. Lipa Pole Pole Available.
+Google Pixel 10,Google,Pixel,256GB,12GB,89000,109000,in_stock,New,Original Google Pixel 10. Tensor G5, 6.3 inch 120Hz, 5x Telephoto, 256GB Storage. 1 Year Warranty.
+Google Pixel 10 Pro,Google,Pixel,128GB,16GB,105000,129000,in_stock,New,Original Google Pixel 10 Pro. Tensor G5, 6.3 inch Super Actua, Pro Camera. 1 Year Warranty.
+Google Pixel 10 Pro,Google,Pixel,256GB,16GB,118000,139000,in_stock,New,Original Google Pixel 10 Pro. Tensor G5, 6.3 inch Super Actua, 256GB Storage. 1 Year Warranty.
+Google Pixel 10 Pro XL,Google,Pixel,256GB,16GB,125000,149000,in_stock,New,Original Google Pixel 10 Pro XL. Tensor G5, 6.8 inch Super Actua, Pro Camera. 1 Year Warranty.
+Google Pixel 10 Pro Fold,Google,Pixel,256GB,16GB,205000,239000,in_stock,New,Original Google Pixel 10 Pro Fold. Tensor G5, 8.0 inch Foldable Display. 1 Year Warranty.
+Google Pixel 10a,Google,Pixel,128GB,8GB,52000,65000,in_stock,New,Original Google Pixel 10a. Tensor G4, 6.3 inch 120Hz, Best Budget Pixel. 1 Year Warranty. Lipa Pole Pole Available.
+Google Pixel 10a,Google,Pixel,256GB,8GB,62000,72000,in_stock,New,Original Google Pixel 10a. Tensor G4, 6.3 inch 120Hz, 256GB Storage. 1 Year Warranty.
+Google Pixel 9a,Google,Pixel,128GB,8GB,45000,58000,in_stock,New,Original Google Pixel 9a. Tensor G4, 6.3 inch 120Hz, 7 Years Updates. 1 Year Warranty.
+Google Pixel 9a,Google,Pixel,256GB,8GB,54000,64000,in_stock,New,Original Google Pixel 9a. Tensor G4, 6.3 inch 120Hz, 256GB Storage. 1 Year Warranty.
+Google Pixel 8a,Google,Pixel,128GB,8GB,35000,45000,in_stock,New,Original Google Pixel 8a. Tensor G3, 6.1 inch 120Hz. 1 Year Warranty.
+Google Pixel 9,Google,Pixel,128GB,12GB,62000,75000,in_stock,Ex-UK,Ex-UK Google Pixel 9. Tested, Clean, Tensor G4. 3 Months Warranty.
+Google Pixel 9 Pro,Google,Pixel,128GB,16GB,85000,100000,in_stock,Ex-UK,Ex-UK Google Pixel 9 Pro. Tested, Clean, Tensor G4. 3 Months Warranty.
+Google Pixel 8 Pro,Google,Pixel,128GB,12GB,48000,60000,in_stock,Ex-UK,Ex-UK Google Pixel 8 Pro. Tested, Clean, Tensor G3. 3 Months Warranty.
+Google Pixel 7 Pro,Google,Pixel,128GB,12GB,32000,42000,in_stock,Ex-UK,Ex-UK Google Pixel 7 Pro. Tested, Clean, Tensor G2. 3 Months Warranty.
+Oppo A3x,Oppo,A Series,64GB,4GB,13999,19999,in_stock,New,Original Oppo A3x. 6.67 inch Display, 5100mAh Battery, 45W Flash Charge, 50MP Camera. 1 Year Warranty. Lipa Pole Pole Available. Delivery Countrywide.
+Oppo A3x,Oppo,A Series,128GB,4GB,16499,21500,in_stock,New,Original Oppo A3x. 6.67 inch Display, 5100mAh Battery, 45W Flash Charge, 50MP Camera. 1 Year Warranty. Lipa Pole Pole Available.
+Oppo A5 4G,Oppo,A Series,128GB,6GB,23500,25999,in_stock,New,Original Oppo A5 4G. 6.67 inch Display, 6000mAh Battery, 45W SUPERVOOC, IP65. 1 Year Warranty. Lipa Pole Pole Available.
+Oppo A5 4G,Oppo,A Series,256GB,8GB,25500,28999,in_stock,New,Original Oppo A5 4G. 6.67 inch Display, 6000mAh Battery, 45W SUPERVOOC, 8GB RAM. 1 Year Warranty.
+Oppo A5 Pro,Oppo,A Series,256GB,8GB,32500,36999,in_stock,New,Original Oppo A5 Pro. 6.67 inch Display, 6000mAh Battery, 50MP Camera, Military Grade Durability. 1 Year Warranty.
+Oppo A6x 4G,Oppo,A Series,64GB,4GB,20000,21999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, Snapdragon 685, 50MP Camera. 2 Years Warranty.
+Oppo A6x 4G,Oppo,A Series,128GB,4GB,23000,24999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, Snapdragon 685. 2 Years Warranty.
+Oppo A6x 4G,Oppo,A Series,256GB,4GB,24500,26999,in_stock,New,Original Oppo A6x 4G. 6.75 inch 120Hz Display, 6500mAh Battery, 256GB Storage. 2 Years Warranty.
+Oppo A6 4G,Oppo,A Series,256GB,8GB,36000,39999,in_stock,New,Original Oppo A6 4G. 6.75 inch 120Hz Display, 6500mAh Battery, 50MP Camera. 2 Years Warranty.
+Oppo A6 Pro 4G,Oppo,A Series,256GB,8GB,44000,47999,in_stock,New,Original Oppo A6 Pro 4G. 6.57 inch Display, 7000mAh Battery, IP69, 80W Flash Charge. 2 Years Warranty.
+Oppo A6 Pro 5G,Oppo,A Series,256GB,8GB,45500,49999,in_stock,New,Original Oppo A6 Pro 5G. 6.57 inch Display, 7000mAh Battery, IP69, 80W Flash Charge, 5G. 2 Years Warranty.
+Oppo Reno 11F,Oppo,Reno,256GB,8GB,42500,46999,in_stock,New,Original Oppo Reno 11F. 6.7 inch 120Hz AMOLED, 5000mAh Battery, 64MP Camera. 1 Year Warranty.
+Oppo Reno 12F 5G,Oppo,Reno,256GB,12GB,44500,49999,in_stock,New,Original Oppo Reno 12F 5G. 6.67 inch AMOLED, 5000mAh Battery, AI Camera, 5G. 1 Year Warranty.
+Oppo Reno 14F,Oppo,Reno,512GB,12GB,54000,59999,in_stock,New,Original Oppo Reno 14F. 6.57 inch Display, 6000mAh Battery, 50MP Camera. 2 Years Warranty.
+Oppo Reno 15F,Oppo,Reno,512GB,12GB,55000,60000,in_stock,New,Original Oppo Reno 15F. 6.57 inch Display, 7000mAh Battery, Snapdragon 6 Gen 1, 80W SUPERVOOC. 2 Years Warranty.
+Oppo Reno 15,Oppo,Reno,512GB,12GB,67500,74999,in_stock,New,Original Oppo Reno 15. 6.59 inch Display, 6500mAh Battery, Snapdragon 7 Gen 4. 2 Years Warranty.
+Oppo Reno 15 Pro 5G,Oppo,Reno,512GB,12GB,76500,95000,in_stock,New,Original Oppo Reno 15 Pro 5G. 6.59 inch Display, 6200mAh Battery, Dimensity 8450, 80W SUPERVOOC. 2 Years Warranty.
+Oppo Reno 16F,Oppo,Reno,256GB,8GB,63000,69999,in_stock,New,Original Oppo Reno 16F. 6.57 inch Display, 6000mAh Battery, AI Camera. 2 Years Warranty.
+Oppo Reno 16,Oppo,Reno,256GB,8GB,72500,79999,in_stock,New,Original Oppo Reno 16. 6.59 inch Display, 6500mAh Battery, Pro Camera. 2 Years Warranty.
+Oppo Find X9 Ultra,Oppo,Find X,512GB,12GB,195000,219000,in_stock,New,Original Oppo Find X9 Ultra. Flagship Camera, Hasselblad, 6.82 inch Display, 6000mAh Battery. 1 Year Warranty.
+Oppo Find X10 Pro Max,Oppo,Find X,512GB,12GB,197000,229000,in_stock,New,Original Oppo Find X10 Pro Max. Flagship, 200MP Camera, 6.9 inch Display. 1 Year Warranty.
+Oppo Find N6,Oppo,Find N,512GB,16GB,225000,259000,in_stock,New,Original Oppo Find N6. Foldable, 8.12 inch Fold Display, 16GB RAM. 1 Year Warranty.
 Lenovo Tab M11 - 8GB RAM - 128GB,31799,35799,8GB RAM - 128GB Storage - 11 inch - WiFi + 4G - Tablet,lenovo-tab-m11.jpg
 Samsung Galaxy Tab A11 - 4GB RAM - 128GB,23799,27799,4GB RAM - 128GB Storage - 11 inch - WiFi + 4G - Tablet,samsung-galaxy-tab-a11.jpg
 Infinix X Pad - 8GB RAM - 256GB,31799,35799,8GB RAM - 256GB Storage - 11 inch - WiFi + 4G - Tablet,infinix-x-pad.jpg
