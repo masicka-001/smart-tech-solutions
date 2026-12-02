@@ -127,28 +127,9 @@ body{background:#fff}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:12px}}
 .card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;color:#333;border:1px solid #f0f0f0}
-.card .img-box{background:#fff;width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:8px}
-./* FIX - Make all phone images fit perfectly */
-.product-card img,
-.product img,
-.card img,
-img.product-image {
-  width: 100% !important;
-  height: 260px !important;
-  object-fit: contain !important;
-  object-position: center !important;
-  background: #ffffff !important;
-  padding: 12px !important;
-  border-radius: 12px !important;
-  display: block !important;
-}
-
-/* Make the card itself the same height so they line up */
-.product-card,
-.product,
-.card {
-  overflow: hidden !important;
-}
+.card .img-box{background:#fff;width:100%;height:170px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:6px}
+.card .img-box img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+@media(min-width:900px){.card .img-box{height:210px}}
 .card .info{padding:6px 4px 8px;text-align:left}
 .card h3{font-size:13px;line-height:1.35;text-align:left;height:36px;overflow:hidden;margin:0 0 4px;font-weight:400;color:#333;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .spec{font-size:11px;color:#999;text-align:left;line-height:1.3;height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
