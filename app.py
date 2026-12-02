@@ -44,12 +44,12 @@ def get_lipa_providers(name, price):
     if any(x in n for x in ["tecno spark 50", "infinix", "itel", "oppo", "zti", "zte"]) and price <= 70000:
         providers.append({"name": "Mogo", "deposit_pct": 25, "weeks": 26, "note": "Tecno Spark 50 / Infinix / itel / OPPO / ZTI only - ID + 6 months M-PESA"})
     if "samsung" in n and any(x in n for x in ["a07", "a08", "a17", "a18", "a26", "a36", "a56"]):
-        providers.append({"name": "Watu Credit - Watu Simu", "deposit_pct": 25, "weeks": 26, "note": "Samsung A-series ONLY - ID + Safaricom 6 months"})
+        providers.append({"name": "Watu Credit - Watu Simu", "deposit_pct": 25, "weeks": 26, "note": "Samsung A-series - ID + Safaricom 6 months"})
     if any(x in n for x in ["samsung", "tecno spark 50", "infinix", "itel", "oppo", "vivo", "realme", "zti", "zte"]) and price <= 70000:
         if "ultra" not in n and "c75" not in n and "gt" not in n:
             providers.append({"name": "Onfon", "deposit_pct": 30, "weeks": 26, "note": "Deposit from KSh 1,000 - Dial *797# to check - Same day"})
     if "sunking" in n or "ez 1" in n or "ez 2" in n or "ez 3" in n:
-        providers.append({"name": "SunKing EasyBuy", "deposit_pct": 15, "weeks": 52, "note": "SunKing EZ ONLY - KSh 2,299-3,099 deposit - KSh 55-65/day"})
+        providers.append({"name": "SunKing EasyBuy", "deposit_pct": 15, "weeks": 52, "note": "SunKing EZ - KSh 2,299-3,099 deposit - KSh 55-65/day"})
     seen = set()
     uniq = []
     for p in providers:
@@ -160,7 +160,7 @@ input{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8
 """
 
 HOME = """
-<div class="banner"><h2>🔥 Best Phone Deals in Kenya</h2><p>Original Phones • 1 Year Warranty • Delivery country wide • Lipa Pole Pole on Selected Phones • we are located at Nairobi CBD and Kricho Town Call 0701 788 919</p></div>
+<div class="banner"><h2>🔥 Best Phone Deals in Kenya</h2><p>Original Phones • 1 Year Warranty • Delivery country wide • Lipa Pole Pole on Selected Phones • we are located at Nairobi CBD and Kericho Town Call 0701 788 919</p></div>
 <div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE - ON SELECTED PHONES</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Ask on WhatsApp.</span></div>
 <h2 style="margin:8px 2px;font-size:15px">📱 {{ total }} Phones Available</h2>
 <form method="get" action="/"><input name="q" value="{{ q }}" placeholder="Search Samsung, iPhone, Tecno..."><button class="btn" type="submit">SEARCH</button></form>
@@ -171,7 +171,7 @@ HOME = """
 <h3>{{ p.name }}</h3>
 <p class="spec">{{ p.spec }}</p>
 <div class="price">KSh {{ "{:,}".format(p.price) }} <s>KSh {{ "{:,}".format(p.old) }}</s></div>
-{% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💰 Cash / WhatsApp Only</p>{% endif %}
+{% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💰 Call for order</p>{% endif %}
 <a class="btn btn-order" href="{{ p.wa_link }}">ORDER</a>
 <a class="btn btn-cart" href="/add/{{ p.id }}">🛒 ADD TO CART</a>
 </div></div>{% endfor %}</div>
