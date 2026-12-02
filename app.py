@@ -10,6 +10,10 @@ WA_MSG = "Hello Smart Tech Solution! I came across this phone and I'm really int
 @app.route('/<filename>')
 def serve_root_image(filename):
     if filename.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        # Check static/images first (OLD WAY), then root
+        static_path = os.path.join(os.path.dirname(__file__), "static", "images", filename)
+        if os.path.exists(static_path):
+            return send_from_directory(os.path.join(os.path.dirname(__file__), "static", "images"), filename)
         return send_from_directory(os.path.dirname(__file__), filename)
     return "Not found", 404
 
@@ -61,12 +65,15 @@ def is_lipa_eligible(name, price):
 def load_products():
     products = []
     path = os.path.join(os.path.dirname(__file__), "products.csv")
-    img_dir = os.path.dirname(__file__)
-    # Build list of real files, lowercased for matching
+    # OLD WAY: images in static/images - RETURNED
+    img_dir = os.path.join(os.path.dirname(__file__), "static", "images")
+    root_dir = os.path.dirname(__file__)
+    # Build list of real files, lowercased for matching - check BOTH folders
     real_files = {}
-    if os.path.exists(img_dir):
-        for fn in os.listdir(img_dir):
-            real_files[fn.lower()] = fn
+    for d in [img_dir, root_dir]:
+        if os.path.exists(d):
+            for fn in os.listdir(d):
+                real_files[fn.lower()] = fn
     if not os.path.exists(path):
         return products
     with open(path, encoding="utf-8") as f:
@@ -77,9 +84,9 @@ def load_products():
                 price = int(row["price"])
                 blocked = is_blocked_phone(name)
                 wanted = row["image"].strip()
-                # Try exact, then lower-case match, then try .jpg/.jpeg/.png/.webp
+                # OLD NAMING: just filename like samsung-a07.jpg
                 found = None
-                if wanted in os.listdir(img_dir) if os.path.exists(img_dir) else False:
+                if os.path.exists(img_dir) and wanted in os.listdir(img_dir):
                     found = wanted
                 elif wanted.lower() in real_files:
                     found = real_files[wanted.lower()]
