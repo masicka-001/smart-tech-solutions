@@ -1,11 +1,11 @@
-# SMART TECH SOLUTIONS - 0701788919 - ALIBABA STYLE + ORDER + SAMSUNG A08 ADDED
+# KOVA MOBILES SOLUTION - 0701788919 - ALIBABA STYLE + ORDER + SAMSUNG A08 ADDED
 from flask import Flask, render_template_string, request, redirect, url_for, session, send_from_directory
 import urllib.parse, csv, os
 
 app = Flask(__name__)
-app.secret_key = "smart-tech-solutions-phones-123"
+app.secret_key = "kova-mobiles-solution-phones-123"
 WHATSAPP = "254701788919"
-WA_MSG = "Hi Smart Tech Solutions! Hope you are doing well! I saw a phone on your website and I would love to order it. Please help me with details. Thank you so much!"
+WA_MSG = "Hi Kova Mobiles Solution! Hope you are doing well! I saw a phone on your website and I would love to order it. Please help me with details. Thank you so much!"
 
 @app.route('/<filename>')
 def serve_root_image(filename):
@@ -92,13 +92,11 @@ def load_products():
                                 found = real_files[base+ext]
                                 break
                     img_file = urllib.parse.quote(found) if found else urllib.parse.quote(wanted)
-                    # FRIENDLY + WELCOMING MESSAGE WITH THIS EXACT PHONE NAME
-                    order_msg = f"Hi Smart Tech Solutions! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {name} - KSh {price:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
+                    order_msg = f"Hi Kova Mobiles Solution! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {name} - KSh {price:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
                     wa_link = f"https://api.whatsapp.com/send?phone={WHATSAPP}&text={urllib.parse.quote(order_msg)}"
                     products.append({"id": i, "name": name, "price": price, "old": int(row["old"]), "spec": row["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(name, price), "providers": get_lipa_providers(name, price), "blocked": blocked, "show_cart": True, "wa_link": wa_link})
                 except:
                     pass
-    # --- NEW: SAMSUNG A08 ADDED AUTOMATICALLY - NO NEED TO EDIT CSV ---
     existing_names = [p["name"].lower() for p in products]
     next_id = len(products) + 1
     new_phones = [
@@ -110,7 +108,7 @@ def load_products():
             wanted = np["image"]
             found = wanted.lower() in real_files and real_files[wanted.lower()] or wanted
             img_file = urllib.parse.quote(found)
-            order_msg = f"Hi Smart Tech Solutions! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {np['name']} - KSh {np['price']:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
+            order_msg = f"Hi Kova Mobiles Solution! Hope you are doing well! 😊 I saw this phone on your website and I really like it: {np['name']} - KSh {np['price']:,}. Is it still available? I would love to order it. Please tell me about delivery and payment. Thank you so much!"
             wa_link = f"https://api.whatsapp.com/send?phone={WHATSAPP}&text={urllib.parse.quote(order_msg)}"
             products.append({"id": next_id, "name": np["name"], "price": np["price"], "old": np["old"], "spec": np["spec"], "img": f"/{img_file}", "lipa": is_lipa_eligible(np["name"], np["price"]), "providers": get_lipa_providers(np["name"], np["price"]), "blocked": False, "show_cart": True, "wa_link": wa_link})
             next_id += 1
@@ -118,14 +116,14 @@ def load_products():
 
 BASE = """
 <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SMART TECH SOLUTIONS - Best Phones in Kenya - and we also offer lipa mdogo mdogo phones</title>
+<title>KOVA MOBILES SOLUTION - Best Phones in Kenya - Lipa Pole Pole Also Available</title>
+<meta name="description" content="Kova Mobiles Solution - Best Phone Deals in Kenya. Original phones with 1 Year Warranty. Samsung, Tecno, Infinix, itel, OPPO, Vivo, iPhone. Lipa Pole Pole Also Available. Nairobi CBD and Kericho Town. Call 0701 788 919">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
 body{background:#fff}
 .header{background:#0f172a;color:#fff;padding:12px 12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
 .header a{color:#fff;text-decoration:none;font-weight:900;font-size:14px}
 .wrap{max-width:1200px;margin:auto;padding:10px 6px 90px}
-/* ALIBABA STYLE: ALWAYS 2 PER ROW */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:12px}}
 .card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;color:#333;border:1px solid #f0f0f0}
@@ -152,26 +150,26 @@ input{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8
 .call-bar a{flex:1;text-align:center;padding:11px;border-radius:8px;text-decoration:none;font-weight:800;font-size:13px}
 .lipa-box{background:#fff;border-radius:12px;padding:12px;margin:8px 0;border:2px solid #f59e0b}
 </style></head><body>
-<div class="topbar">📍 SMART TECH SOLUTIONS | Pay on Delivery | Lipa Pole Pole on Selected Phones | Call: 0701 788 919</div>
-<div class="header"><a href="/">SMART TECH SOLUTIONS 📱</a><div><a href="/">Home</a> | <a href="/cart">Cart ({{ cart_count }})</a></div></div>
+<div class="topbar">📍 KOVA MOBILES SOLUTION | Lipa Pole Pole Also Available | Call: 0701 788 919</div>
+<div class="header"><a href="/">KOVA MOBILES SOLUTION 📱</a><div><a href="/">Home</a> | <a href="/cart">Cart ({{ cart_count }})</a></div></div>
 <div class="wrap">{{ content | safe }}</div>
-<div class="call-bar"><a href="tel:0701788919" style="background:#0f172a;color:#fff">📞 CALL NOW</a><a href="https://api.whatsapp.com/send?phone=254701788919&text=Hello%20SMART%20TECH%20SOLUTIONS" style="background:#25d366;color:#fff">💬 WHATSAPP</a></div>
+<div class="call-bar"><a href="tel:0701788919" style="background:#0f172a;color:#fff">📞 CALL NOW</a><a href="https://api.whatsapp.com/send?phone=254701788919&text=Hello%20KOVA%20MOBILES%20SOLUTION" style="background:#25d366;color:#fff">💬 WHATSAPP</a></div>
 </body></html>
 """
 
 HOME = """
-<div class="banner"><h2>🔥 Best Phone Deals in Kenya</h2><p>Original Phones • 1 Year Warranty • Delivery country wide • Lipa Pole Pole on Selected Phones • we are located at Nairobi CBD and Kericho Town Call 0701 788 919</p></div>
-<div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE - ON SELECTED PHONES</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Ask on WhatsApp.</span></div>
+<div class="banner"><h2>🔥 Best Phone Deals in Kenya</h2><p>Original Phones • 1 Year Warranty • Delivery country wide • Lipa Pole Pole Also Available • we are located at Nairobi CBD and Kericho Town Call 0701 788 919</p></div>
+<div style="background:#fef3c7;padding:10px;border-radius:10px;text-align:center;margin:8px 0"><b>📱 LIPA POLE POLE ALSO AVAILABLE</b><br><span style="font-size:12px">Tecno Spark 50, Infinix, itel, OPPO, Samsung A-series, Vivo, ZTI, SunKing EZ - Ask on WhatsApp.</span></div>
 <h2 style="margin:8px 2px;font-size:15px">📱 {{ total }} Phones Available</h2>
 <form method="get" action="/"><input name="q" value="{{ q }}" placeholder="Search Samsung, iPhone, Tecno..."><button class="btn" type="submit">SEARCH</button></form>
 <div class="grid">{% for p in products %}
 <div class="card">
-<div class="img-box"><img src="{{ p.img }}" loading="lazy" alt="{{ p.name }}" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x600?text=SMART+TECH'"></div>
+<div class="img-box"><img src="{{ p.img }}" loading="lazy" alt="{{ p.name }}" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x600?text=KOVA+MOBILES'"></div>
 <div class="info">
 <h3>{{ p.name }}</h3>
 <p class="spec">{{ p.spec }}</p>
 <div class="price">KSh {{ "{:,}".format(p.price) }} <s>KSh {{ "{:,}".format(p.old) }}</s></div>
-{% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💰 Call for order</p>{% endif %}
+{% if p.lipa %}<span class="lipa-tag">📱 Lipa Pole Pole Available</span>{% else %}<p class="stock" style="color:#999">💬 Call for Order</p>{% endif %}
 <a class="btn btn-order" href="{{ p.wa_link }}">ORDER</a>
 <a class="btn btn-cart" href="/add/{{ p.id }}">🛒 ADD TO CART</a>
 </div></div>{% endfor %}</div>
@@ -180,7 +178,7 @@ HOME = """
 LIPA_PAGE = """
 <a href="/">Back to Phones</a>
 <div style="background:#fff;padding:14px;border-radius:12px;margin:10px 0;text-align:center">
-<img src="{{ p.img }}" style="width:180px;height:180px;object-fit:contain" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=SMART+TECH'">
+<img src="{{ p.img }}" style="width:180px;height:180px;object-fit:contain" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=KOVA+MOBILES'">
 <h2 style="font-size:16px;margin-top:8px">{{ p.name }}</h2>
 <p style="font-size:12px;color:#666">{{ p.spec }}</p>
 <h3 style="margin-top:8px">Cash Price: KSh {{ "{:,}".format(p.price) }}</h3>
@@ -225,7 +223,7 @@ CART_PAGE = """
 CHECKOUT = """
 <h2>⚡ Quick Order - Delivery country wide</h2>
 <form method="post" action="/checkout"><input name="name" placeholder="Your Full Name" required><input name="phone" placeholder="Phone e.g. 0701 788 919" required><input name="location" placeholder="Location / Estate" required>
-<select name="payment" style="width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8px"><option value="Cash on Delivery">Cash on Delivery - Full Payment</option><option value="Lipa Pole Pole - Onfon">Lipa Pole Pole - Onfon (if eligible)</option><option value="Lipa Pole Pole - Mogo">Lipa Pole Pole - Mogo</option><option value="Lipa Pole Pole - Watu Credit">Lipa Pole Pole - Watu (Samsung A-series)</option><option value="Lipa Pole Pole - SunKing">Lipa Pole Pole - SunKing EZ Only</option><option value="Ziidi - Save Pole Pole">Ziidi - Save Pole Pole, Buy Later</option></select>
+<select name="payment" style="width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:8px"><option value="Call for Order">Call for Order - Call 0701 788 919</option><option value="Lipa Pole Pole - Onfon">Lipa Pole Pole - Onfon (if eligible)</option><option value="Lipa Pole Pole - Mogo">Lipa Pole Pole - Mogo</option><option value="Lipa Pole Pole - Watu Credit">Lipa Pole Pole - Watu (Samsung A-series)</option><option value="Lipa Pole Pole - SunKing">Lipa Pole Pole - SunKing EZ Only</option><option value="Ziidi - Save Pole Pole">Ziidi - Save Pole Pole, Buy Later</option></select>
 <button class="btn" type="submit">SEND ORDER TO WHATSAPP →</button></form>
 <p style="text-align:center;margin-top:12px">Call / WhatsApp: <b>0701 788 919</b></p>
 """
@@ -236,6 +234,7 @@ def get_cart():
 @app.route("/")
 def home():
     PRODUCTS = load_products()
+    # SHOW ALL 157 PHONES - NO FILTER
     q = request.args.get("q", "").lower()
     filtered = [p for p in PRODUCTS if q in p["name"].lower()] if q else PRODUCTS
     content = render_template_string(HOME, products=filtered, q=request.args.get("q", ""), wa=WHATSAPP, wa_msg=urllib.parse.quote(WA_MSG), total=len(PRODUCTS))
@@ -249,7 +248,7 @@ def lipa(pid):
         return redirect(url_for("home"))
     providers = []
     for lp in prod["providers"]:
-        msg = urllib.parse.quote(f"Hi SMART TECH! Hope you are doing well! I want {prod['name']} with LIPA POLE POLE via {lp['name']}. Please check if I qualify. My name is:")
+        msg = urllib.parse.quote(f"Hi KOVA! Hope you are doing well! I want {prod['name']} with LIPA POLE POLE via {lp['name']}. Please check if I qualify. My name is:")
         providers.append({**lp, "msg": msg})
     content = render_template_string(LIPA_PAGE, p=prod, providers=providers, wa=WHATSAPP)
     return render_template_string(BASE, content=content, cart_count=sum(get_cart().values()))
@@ -293,7 +292,7 @@ def checkout():
         name = request.form.get("name")
         phone = request.form.get("phone")
         location = request.form.get("location")
-        payment = request.form.get("payment", "Cash on Delivery")
+        payment = request.form.get("payment", "Call for Order")
         cart = get_cart()
         lines = [WA_MSG, "", "--- PHONE ORDER ---"]
         total = 0
