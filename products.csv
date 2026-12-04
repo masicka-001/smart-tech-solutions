@@ -2,7 +2,6 @@ name,price,old,spec,image
 Vivo V70 - 12GB RAM - 512GB,78799,82799,12GB RAM - 512GB Storage - Dual SIM - 5G,vivo-v70-5g.jpg
 Vivo V70 - 8GB RAM - 256GB,66799,70799,8GB RAM - 256GB Storage - Dual SIM - 5G,vivo-v70-5g.jpg
 iQOO 13 5G - 12GB RAM - 256GB,89799,93799,12GB RAM - 256GB Storage - Dual SIM - 5G - Snapdragon 8 Elite - Import,iQOO-13-5g.jpg
-name,price,old,spec,image
 Xiaomi Poco C71 - 4GB RAM - 128GB,12999,14999,"4GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 32MP Camera - 8MP Selfie - 5200mAh Battery - Dual SIM - 4G",xiaomi-poco-c71.jpg
 Xiaomi Redmi A7 - 4GB RAM - 128GB,14399,16499,"4GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 32MP Camera - 8MP Selfie - 5200mAh Battery - Dual SIM - 4G",xiaomi-redmi-a7.jpg
 Xiaomi Redmi A7 Pro - 4GB RAM - 128GB,15599,17999,"4GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 5200mAh Battery - Dual SIM - 4G",xiaomi-redmi-a7-pro.jpg
@@ -10,43 +9,58 @@ Xiaomi Poco C81 Pro - 4GB RAM - 128GB,17499,19999,"4GB RAM - 128GB Storage - 6.9
 Xiaomi Redmi 15C - 4GB RAM - 128GB,18499,20999,"4GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 4G",xiaomi-redmi-15c.jpg
 Xiaomi Poco C85 - 6GB RAM - 128GB,18799,21499,"6GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 4G",xiaomi-poco-c85.jpg
 Xiaomi Poco M7 - 6GB RAM - 128GB,18999,21999,"6GB RAM - 128GB Storage - 6.9 inch LCD 144Hz - 50MP Camera - 8MP Selfie - 7000mAh Battery - Dual SIM - 4G",xiaomi-poco-m7.jpg
-Xiaomi Redmi 14 - 6GB RAM - 128GB,22499,24999,"6GB RAM - 128GB Storage - 6.88 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 5160mAh Battery - Dual SIM - 4G",xiaomi-redmi-14.jpg
+Xiaomi Redmi 17 - 6GB RAM - 128GB,19999,22999,"6GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 4G",xiaomi-redmi-17.jpg
+Xiaomi Redmi 15 5G - 6GB RAM - 128GB,22499,25499,"6GB RAM - 128GB Storage - 6.9 inch LCD 144Hz - 50MP Camera - 8MP Selfie - 7000mAh Battery - Dual SIM - 5G",xiaomi-redmi-15-5g.jpg
 Xiaomi Redmi 15 - 6GB RAM - 128GB,22999,25999,"6GB RAM - 128GB Storage - 6.9 inch LCD 144Hz - 50MP Camera - 8MP Selfie - 7000mAh Battery - Dual SIM - 4G",xiaomi-redmi-15.jpg
+Xiaomi Redmi Note 14 - 8GB RAM - 256GB,22999,25999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5500mAh Battery - 33W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-14.jpg
+Xiaomi Redmi 17 5G - 6GB RAM - 128GB,23999,26999,"6GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 5G",xiaomi-redmi-17-5g.jpg
 Xiaomi Redmi Note 14s - 8GB RAM - 256GB,24499,27499,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 16MP Selfie - 5000mAh Battery - 67W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-14s.jpg
 Xiaomi Redmi Note 12 Pro 5G - 8GB RAM - 256GB,24999,27999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 16MP Selfie - 5000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-12-pro.jpg
-Xiaomi Redmi Note 14 - 8GB RAM - 256GB,26999,29999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5500mAh Battery - 33W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-14.jpg
-Xiaomi Redmi 17 - 6GB RAM - 128GB,26999,29999,"6GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 4G",xiaomi-redmi-17.jpg
+Xiaomi Redmi Note 17 - 8GB RAM - 256GB,26999,29999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-17.jpg
+Xiaomi Redmi Note 15 - 8GB RAM - 256GB,26999,29999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-15.jpg
 Xiaomi Poco C95 Pro - 8GB RAM - 256GB,27999,30999,"8GB RAM - 256GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 4G",xiaomi-poco-c95-pro.jpg
-Xiaomi Redmi 17 5G - 6GB RAM - 128GB,30999,33999,"6GB RAM - 128GB Storage - 6.9 inch LCD 120Hz - 50MP Camera - 8MP Selfie - 6000mAh Battery - Dual SIM - 5G",xiaomi-redmi-17-5g.jpg
-Xiaomi Redmi Note 15 - 8GB RAM - 256GB,31499,34499,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-15.jpg
-Xiaomi Poco M8 5G - 6GB RAM - 128GB,34499,37499,"6GB RAM - 128GB Storage - 6.9 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - Dual SIM - 5G",xiaomi-poco-m8.jpg
-Xiaomi Redmi Note 14 Pro 5G - 8GB RAM - 256GB,34999,37999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5110mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-14-pro-5g.jpg
-Xiaomi Poco X7 Pro 5G - 8GB RAM - 256GB,35699,38999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x7-pro.jpg
-Xiaomi Redmi Note 14 Pro 4G - 8GB RAM - 256GB,36999,39999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 32MP Selfie - 5500mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-14-pro.jpg
-Xiaomi Redmi Note 15 Pro 5G - 8GB RAM - 256GB,38999,41999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-15-pro-5g.jpg
-Xiaomi Redmi Note 15 Pro - 8GB RAM - 256GB,39999,42999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-15-pro.jpg
-Xiaomi Poco X8 Pro - 8GB RAM - 256GB,40000,43999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x8-pro.jpg
+Xiaomi Poco M8 5G - 6GB RAM - 128GB,30999,33999,"6GB RAM - 128GB Storage - 6.9 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - Dual SIM - 5G",xiaomi-poco-m8.jpg
+Xiaomi Redmi Note 14 5G - 8GB RAM - 256GB,31499,34499,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5110mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-14-5g.jpg
+Xiaomi Redmi Note 14 Pro 5G - 8GB RAM - 256GB,31999,34999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5110mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-14-pro-5g.jpg
+Xiaomi Poco X7 Pro - 8GB RAM - 256GB,34499,37499,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x7-pro.jpg
+Xiaomi Redmi Note 17 Pro 5G - 8GB RAM - 256GB,34999,37999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-17-pro-5g.jpg
+Xiaomi 12 Pro 5G - 12GB RAM - 256GB,34999,38999,"12GB RAM - 256GB Storage - 6.73 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 4600mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-12-pro.jpg
+Xiaomi Redmi Note 15 5G - 8GB RAM - 256GB,35699,38999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-15-5g.jpg
+Xiaomi Poco M8 Pro 5G - 8GB RAM - 256GB,38499,41999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-poco-m8-pro.jpg
+Xiaomi Redmi Note 15 Pro - 8GB RAM - 256GB,38999,41999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 4G",xiaomi-redmi-note-15-pro.jpg
+Xiaomi Redmi Note 15 Pro 5G - 8GB RAM - 256GB,39999,42999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5800mAh Battery - 45W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-15-pro-5g.jpg
+Xiaomi Redmi Note 14 Pro Plus - 8GB RAM - 256GB,39999,42999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5110mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-14-pro-plus.jpg
 Xiaomi Redmi Note 15 Pro Plus - 8GB RAM - 256GB,44999,48999,"8GB RAM - 256GB Storage - 6.83 inch AMOLED 120Hz - 200MP Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-15-pro-plus.jpg
-Xiaomi Redmi Note 14 Pro Plus 5G - 8GB RAM - 256GB,49999,53999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5110mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-14-pro-plus.jpg
-Xiaomi 13 Lite 5G - 8GB RAM - 256GB,50999,54999,"8GB RAM - 256GB Storage - 6.55 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 4500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-13-lite.jpg
-Xiaomi Poco X8 Pro Max - 12GB RAM - 512GB,53499,57999,"12GB RAM - 512GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x8-pro-max.jpg
-Xiaomi Redmi Note 17 Pro Max - 8GB RAM - 256GB,57499,61999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-17-pro-max.jpg
+Xiaomi Poco X8 Pro - 8GB RAM - 256GB,50999,54999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x8-pro.jpg
+Xiaomi 13 Lite 5G - 8GB RAM - 256GB,53299,57999,"8GB RAM - 256GB Storage - 6.55 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 4500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-13-lite.jpg
+Xiaomi Redmi Note 17 Pro Max 5G - 8GB RAM - 256GB,53999,58999,"8GB RAM - 256GB Storage - 6.77 inch AMOLED 120Hz - 200MP Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-redmi-note-17-pro-max.jpg
+Xiaomi Mi 11 5G - 8GB RAM - 256GB,54999,59999,"8GB RAM - 256GB Storage - 6.81 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 4600mAh Battery - 55W Fast Charging - Dual SIM - 5G",xiaomi-mi-11.jpg
+Xiaomi 15T 5G - 12GB RAM - 256GB,57499,62999,"12GB RAM - 256GB Storage - 6.83 inch AMOLED 144Hz - 50MP Leica Camera - 32MP Selfie - 5500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-15t.jpg
 Xiaomi 12T - 8GB RAM - 256GB,60199,64999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 108MP Camera - 20MP Selfie - 5000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-12t.jpg
-Xiaomi 13T - 8GB RAM - 256GB,64499,69999,"8GB RAM - 256GB Storage - 6.67 inch AMOLED 144Hz - 50MP Leica Camera - 20MP Selfie - 5000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-13t.jpg
-Xiaomi 15T 5G - 12GB RAM - 256GB,67499,72999,"12GB RAM - 256GB Storage - 6.83 inch AMOLED 144Hz - 50MP Leica Camera - 32MP Selfie - 5500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-15t.jpg
-Xiaomi Poco F8 Pro - 12GB RAM - 256GB,68199,73999,"12GB RAM - 256GB Storage - 6.59 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6210mAh Battery - 100W Fast Charging - Dual SIM - 5G",xiaomi-poco-f8-pro.jpg
-Xiaomi 12T Pro - 12GB RAM - 256GB,69999,75999,"12GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-12t-pro.jpg
-Xiaomi 13 Pro 5G - 12GB RAM - 256GB,70999,76999,"12GB RAM - 256GB Storage - 6.73 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 4820mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-13-pro.jpg
-Xiaomi 17 5G - 12GB RAM - 256GB,79999,85999,"12GB RAM - 256GB Storage - 6.3 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-17.jpg
-Xiaomi 15 5G - 12GB RAM - 256GB,81999,87999,"12GB RAM - 256GB Storage - 6.36 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 5240mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-15.jpg
-Xiaomi 17 Pro 5G - 12GB RAM - 256GB,88999,94999,"12GB RAM - 256GB Storage - 6.3 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-17-pro.jpg
-Xiaomi 17 Pro Max - 12GB RAM - 512GB,108999,114999,"12GB RAM - 512GB Storage - 6.9 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-17-pro-max.jpg
-Xiaomi Poco F8 Ultra - 12GB RAM - 256GB,96999,102999,"12GB RAM - 256GB Storage - 6.9 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 6000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-poco-f8-ultra.jpg
-Xiaomi 14 5G - 12GB RAM - 256GB,103999,109999,"12GB RAM - 256GB Storage - 6.36 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 4610mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-14.jpg
-Xiaomi 15 Pro 5G - 12GB RAM - 256GB,110999,116999,"12GB RAM - 256GB Storage - 6.73 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6100mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-15-pro.jpg
-Xiaomi 17 Ultra 5G - 12GB RAM - 512GB,139999,149999,"12GB RAM - 512GB Storage - 6.9 inch AMOLED 120Hz - 50MP Leica 1-inch Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-17-ultra.jpg
-Xiaomi Mix Flip - 12GB RAM - 512GB,140999,149999,"12GB RAM - 512GB Storage - 6.86 inch AMOLED 120Hz - Foldable - 50MP Camera - 32MP Selfie - 4780mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mix-flip.jpg
-Xiaomi Mix Fold 4 - 16GB RAM - 512GB,174999,189999,"16GB RAM - 512GB Storage - 7.98 inch AMOLED 120Hz - Foldable - 50MP Leica Camera - 16MP Selfie - 5100mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mix-fold.jpg
+Xiaomi Poco X8 Pro Max - 12GB RAM - 512GB,64999,69999,"12GB RAM - 512GB Storage - 6.67 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-poco-x8-pro-max.jpg
+Xiaomi Mi 11 Pro 5G - 8GB RAM - 256GB,67499,72999,"8GB RAM - 256GB Storage - 6.81 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 5000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mi-11-pro.jpg
+Xiaomi Poco F8 Pro - 12GB RAM - 256GB,68999,74999,"12GB RAM - 256GB Storage - 6.59 inch AMOLED 120Hz - 50MP Camera - 20MP Selfie - 6210mAh Battery - 100W Fast Charging - Dual SIM - 5G",xiaomi-poco-f8-pro.jpg
+Xiaomi 17T 5G - 12GB RAM - 256GB,68999,74999,"12GB RAM - 256GB Storage - 6.83 inch AMOLED 144Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-17t.jpg
+Xiaomi 13 5G - 8GB RAM - 256GB,70999,76999,"8GB RAM - 256GB Storage - 6.36 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 4500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-13.jpg
+Xiaomi Poco F9 Pro - 12GB RAM - 256GB,79999,85999,"12GB RAM - 256GB Storage - 6.59 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 6000mAh Battery - 100W Fast Charging - Dual SIM - 5G",xiaomi-poco-f9-pro.jpg
+Xiaomi 12T Pro - 12GB RAM - 256GB,79999,85999,"12GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 200MP Camera - 20MP Selfie - 5000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-12t-pro.jpg
+Xiaomi 13 Pro 5G - 12GB RAM - 256GB,80999,86999,"12GB RAM - 256GB Storage - 6.73 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 4820mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-13-pro.jpg
+Xiaomi Black Shark 5 Pro 5G - 12GB RAM - 256GB,81999,87999,"12GB RAM - 256GB Storage - 6.67 inch AMOLED 144Hz - 108MP Camera - 16MP Selfie - 4650mAh Battery - 120W Fast Charging - Dual SIM - 5G - Gaming",xiaomi-black-shark-5-pro.jpg
+Xiaomi 15T Pro 5G - 12GB RAM - 256GB,88999,94999,"12GB RAM - 256GB Storage - 6.83 inch AMOLED 144Hz - 50MP Leica Camera - 32MP Selfie - 5500mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-15t-pro.jpg
+Xiaomi 17 5G - 12GB RAM - 256GB,89999,95999,"12GB RAM - 256GB Storage - 6.3 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-17.jpg
+Xiaomi 17T Pro 5G - 12GB RAM - 256GB,89999,95999,"12GB RAM - 256GB Storage - 6.83 inch AMOLED 144Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-17t-pro.jpg
+Xiaomi 15 5G - 12GB RAM - 256GB,91499,97499,"12GB RAM - 256GB Storage - 6.36 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 5240mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-15.jpg
+Xiaomi Poco F9 Ultra - 12GB RAM - 256GB,96999,102999,"12GB RAM - 256GB Storage - 6.9 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 6000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-poco-f9-ultra.jpg
+Xiaomi Poco F8 Ultra - 12GB RAM - 256GB,97999,103999,"12GB RAM - 256GB Storage - 6.9 inch AMOLED 120Hz - 50MP Camera - 32MP Selfie - 6000mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-poco-f8-ultra.jpg
+Xiaomi 14 Ultra 5G - 12GB RAM - 256GB,103999,109999,"12GB RAM - 256GB Storage - 6.36 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 4610mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-14.jpg
+Xiaomi Mi Mix 4 5G - 12GB RAM - 256GB,108599,114999,"12GB RAM - 256GB Storage - 6.67 inch AMOLED 120Hz - 108MP Camera - 20MP Under Display Selfie - 4500mAh Battery - 120W Fast Charging - Dual SIM - 5G",xiaomi-mi-mix-4.jpg
+Xiaomi Mix Flip - 12GB RAM - 512GB,119999,129999,"12GB RAM - 512GB Storage - 6.86 inch AMOLED 120Hz - Foldable - 50MP Camera - 32MP Selfie - 4780mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mix-flip.jpg
+Xiaomi 18 Pro 5G - 12GB RAM - 256GB,130999,139999,"12GB RAM - 256GB Storage - 6.73 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6100mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-18-pro.jpg
+Xiaomi 15 Ultra 5G - 16GB RAM - 512GB,139999,149999,"16GB RAM - 512GB Storage - 6.73 inch AMOLED 120Hz - 50MP Leica 1-inch Camera - 32MP Selfie - 5410mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-15-ultra.jpg
+Xiaomi 17 Ultra - 12GB RAM - 512GB,140499,149999,"12GB RAM - 512GB Storage - 6.9 inch AMOLED 120Hz - 50MP Leica 1-inch Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-17-ultra.jpg
+Xiaomi 18 Pro Max - 12GB RAM - 512GB,160999,169999,"12GB RAM - 512GB Storage - 6.9 inch AMOLED 120Hz - 50MP Leica Camera - 32MP Selfie - 6000mAh Battery - 90W Fast Charging - Dual SIM - 5G",xiaomi-18-pro-max.jpg
+Xiaomi Mi Mix Fold - 12GB RAM - 256GB,174099,184999,"12GB RAM - 256GB Storage - 8.01 inch AMOLED 120Hz - Foldable - 108MP Camera - 20MP Selfie - 5020mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mi-mix-fold.jpg
+Xiaomi Mix Fold 2 5G - 12GB RAM - 512GB,176299,189999,"12GB RAM - 512GB Storage - 7.92 inch AMOLED 120Hz - Foldable - 50MP Leica Camera - 20MP Selfie - 4500mAh Battery - 67W Fast Charging - Dual SIM - 5G",xiaomi-mix-fold-2.jpg
 RedMagic 10 Pro - 16GB RAM - 512GB,92800,96800,16GB RAM - 512GB Storage - Dual SIM - 5G - 144Hz Gaming - Fan,redmagic-10-pro-5g.jpg
 Nothing Phone 3a Lite - 8GB RAM - 128GB,36200,39999,"8GB RAM - 128GB Storage - 6.77 inch AMOLED 120Hz - 50MP + 8MP + 2MP Camera - 16MP Selfie - 5000mAh Battery - 45W Fast Charging - Dual SIM",nothing-phone-3a-lite-5g.jpg
 Nothing Phone 4a - 8GB RAM - 128GB,45150,49999,"8GB RAM - 128GB Storage - 6.77 inch AMOLED 120Hz - 50MP + 50MP + 8MP Camera - 32MP Selfie - 5150mAh Battery - 45W Fast Charging - Dual SIM",nothing-phone-4a-5g.jpg
