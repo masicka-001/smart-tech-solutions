@@ -23,8 +23,6 @@ def is_blocked_phone(name):
         return True
     if "realme c75" in n:
         return True
-    if "redmi" in n:
-        return True
     if "tecno" in n:
         if "spark 50" in n:
             return False
